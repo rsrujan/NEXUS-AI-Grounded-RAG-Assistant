@@ -276,7 +276,7 @@ Interested in Artificial Intelligence, Generative AI, Retrieval-Augmented Genera
 
 - GitHub: [https://github.com/rsrujan](https://github.com/rsrujan)
 - Project Repository: [https://github.com/rsrujan/NEXUS-AI-Grounded-RAG-Assistant](https://github.com/rsrujan/NEXUS-AI-Grounded-RAG-Assistant)
-
+- Live app link: https://nexus-ai-grounded-rag-assistant-jspj3mx8s9yuxdmh7vcvuh.streamlit.app/
 <br>
 
 ## 📜 License
